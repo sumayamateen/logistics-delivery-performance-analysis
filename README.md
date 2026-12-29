@@ -62,10 +62,10 @@ images/     dashboard and workbook screenshots
 ```
 
 ## Dashboard
-![Complaint volume](images/powerbi/01_complaint_volume.png)
-![Delivery failure rate](images/powerbi/02_delivery_failure_rate.png)
-![Weight shortfall](images/powerbi/03_recoverable_revenue.png)
-![COD audit](images/powerbi/04_cash_on_delivery_audit.png)
-![Delivery time](images/powerbi/05_service_time_audit.png)
+![Complaint volume](PowerBI_Screenshot_01_complaint_volume.png)
+![Delivery failure rate](PowerBI_Screenshot_02_delivery_failure_rate.png)
+![Weight shortfall](PowerBI_Screenshot_03_recoverable_revenue.png)
+![COD audit](PowerBI_Screenshot_04_cash_on_delivery_audit.png)
+![Delivery time](PowerBI_Screenshot_05_service_time_audit.png)
 
 [Full report](reports/business_insights_and_recommendations.pdf) · [Dashboard PDF](powerbi/flowroute_dashboard_export.pdf)
