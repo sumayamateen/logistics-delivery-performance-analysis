@@ -2,7 +2,7 @@
 
 **PostgreSQL · Excel · Power BI** | Business simulation by DataSimHQ | 1.8M shipments · 8 hubs in Nigeria · 2020–2024
 
-![Raw vs corrected KPIs](images/powerbi/06_kpis_analysis.png)
+![Raw vs corrected KPIs](PowerBI_Screenshot_06_kpis_analysis.png)
 
 ## Business problem
 Operations and finance leaders needed to know whether rising complaints came from a weak hub, real delivery failures, financial leakage or bad reporting.
