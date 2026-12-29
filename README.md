@@ -63,23 +63,25 @@ images/     dashboard and workbook screenshots
 
 ## Dashboard
 
-#**Complaint Volume**
+## Dashboard
+
+### **Complaint Volume**
 
 ![Complaint volume](PowerBI_Screenshot_01_complaint_volume.png)
 
-**Delivery Failure Rate**
+### **Delivery Failure Rate**
 
 ![Delivery failure rate](PowerBI_Screenshot_02_delivery_failure_rate.png)
 
-**Weight Shortfall**
+### **Weight Shortfall**
 
 ![Weight shortfall](PowerBI_Screenshot_03_recoverable_revenue.png)
 
-**COD Audit**
+### **COD Audit**
 
 ![COD audit](PowerBI_Screenshot_04_cash_on_delivery_audit.png)
 
-**Delivery Time**
+### **Delivery Time**
 
 ![Delivery time](PowerBI_Screenshot_05_service_time_audit.png)
 
