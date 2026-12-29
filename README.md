@@ -68,4 +68,4 @@ images/     dashboard and workbook screenshots
 ![COD audit](PowerBI_Screenshot_04_cash_on_delivery_audit.png)
 ![Delivery time](PowerBI_Screenshot_05_service_time_audit.png)
 
-[Full report](business_insights_and_recommendations.pdf) · [Dashboard PDF](flowroute_dashboard_export.pdf)
+[Full report](business_insights_&_recommendations.pdf) · [Dashboard PDF](flowroute_dashboard_export.pdf)
