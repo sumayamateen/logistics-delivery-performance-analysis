@@ -63,7 +63,7 @@ images/     dashboard and workbook screenshots
 
 ## Dashboard
 
-**Complaint Volume**
+#**Complaint Volume**
 
 ![Complaint volume](PowerBI_Screenshot_01_complaint_volume.png)
 
