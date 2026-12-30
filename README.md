@@ -1,5 +1,4 @@
-<h1 align="center">Logistics Delivery Performance Analysis</h1>
-<h3 align="center"><b>Can FlowRoute Trust Its Numbers?</b></h3>
+# Logistics Delivery Performance Analysis: Can FlowRoute Trust Its Numbers?
 
 **PostgreSQL · Excel · Power BI** | Business simulation by DataSimHQ | 1.8M shipments · 8 hubs in Nigeria · 2020–2024
 
